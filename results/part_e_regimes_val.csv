@@ -1,0 +1,4 @@
+﻿Situation,Configuration,Train Loss finale,Val Loss finale,Écart (Val - Train),Val Accuracy,Val F1,Val AUC
+Underfitting,"Modèle trop simple (2 neurones) + SGD lr=0,0005, 80 ep.",0.6037,0.6209,0.0172,0.6894,0.4781,0.7288
+Bon ajustement,"MLP retenu (32,) + Adam lr=0,001 + L2=1e-2, 120 ep.",0.0509,0.0831,0.0322,0.9718,0.961,0.9963
+Overfitting,"Gros MLP (128, 64, 32) sans régul., Adam lr=0,002, 250 ep.",0.0,0.5843,0.5843,0.9647,0.9508,0.9794

@@ -1,0 +1,9 @@
+{
+  "best_epoch_seed42": 48,
+  "best_val_loss": 0.0724109804795872,
+  "best_val_acc": 0.9882352941176471,
+  "best_val_brier": 0.0182735123625661,
+  "final_val_loss": 0.24349376428298447,
+  "final_val_acc": 0.9647058823529412,
+  "final_val_brier": 0.034140860990187635
+}

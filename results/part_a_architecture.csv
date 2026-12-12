@@ -1,0 +1,2 @@
+﻿Couche,Forme de W,Forme de b,Nb de paramètres,Activation
+Entrée -> Sortie (Sigmoïde),"(1, 30)","(1, 1)",31,Sigmoïde (logits -> probabilité)

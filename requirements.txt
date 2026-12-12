@@ -1,0 +1,13 @@
+# Dépendances directes autorisées (versions exactes mesurées sous Python 3.14.3)
+numpy==2.4.2
+pandas==3.0.1
+scikit-learn==1.8.0
+matplotlib==3.10.8
+seaborn==0.13.2
+python-docx==1.2.0
+python-pptx==1.0.2
+ipykernel==7.2.0
+pytest==9.2.0
+# Outils d'exécution reproductible du notebook
+nbformat==5.10.4
+nbclient==0.10.4

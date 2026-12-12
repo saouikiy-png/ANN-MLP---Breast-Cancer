@@ -1,0 +1,220 @@
+{
+  "d1_architectures": [
+    {
+      "Architecture": "0 couche () [ANN Adam]",
+      "hidden_layers": "()",
+      "Nb paramètres": 31,
+      "val_loss_mean": 0.07281671289405547,
+      "val_loss_std": 0.0026684159177987796,
+      "accuracy_mean": 0.976470588235294,
+      "f1_mean": 0.967741935483871,
+      "auc_mean": 0.9970518867924527,
+      "diff_vs_ann0_mean": 0.0,
+      "diff_vs_ann0_std": 0.0
+    },
+    {
+      "Architecture": "1 couche (8)",
+      "hidden_layers": "(8,)",
+      "Nb paramètres": 257,
+      "val_loss_mean": 0.08753205900138915,
+      "val_loss_std": 0.004128159582848404,
+      "accuracy_mean": 0.9788235294117648,
+      "f1_mean": 0.9710189452124937,
+      "auc_mean": 0.9944575471698114,
+      "diff_vs_ann0_mean": 0.014715346107333674,
+      "diff_vs_ann0_std": 0.005953189824019769
+    },
+    {
+      "Architecture": "1 couche (32)",
+      "hidden_layers": "(32,)",
+      "Nb paramètres": 1025,
+      "val_loss_mean": 0.07409104665613017,
+      "val_loss_std": 0.00448030672106202,
+      "accuracy_mean": 0.9811764705882353,
+      "f1_mean": 0.9741885119991942,
+      "auc_mean": 0.9963443396226415,
+      "diff_vs_ann0_mean": 0.0012743337620747031,
+      "diff_vs_ann0_std": 0.005580482389858731
+    },
+    {
+      "Architecture": "2 couches (32, 16)",
+      "hidden_layers": "(32, 16)",
+      "Nb paramètres": 1537,
+      "val_loss_mean": 0.09102819657576719,
+      "val_loss_std": 0.00910753555711597,
+      "accuracy_mean": 0.9764705882352942,
+      "f1_mean": 0.9676344925419489,
+      "auc_mean": 0.9943396226415094,
+      "diff_vs_ann0_mean": 0.01821148368171172,
+      "diff_vs_ann0_std": 0.008200454929737665
+    },
+    {
+      "Architecture": "2 couches (64, 32)",
+      "hidden_layers": "(64, 32)",
+      "Nb paramètres": 4097,
+      "val_loss_mean": 0.08243225017667302,
+      "val_loss_std": 0.008795129272304504,
+      "accuracy_mean": 0.9788235294117648,
+      "f1_mean": 0.9709115022705715,
+      "auc_mean": 0.9965801886792451,
+      "diff_vs_ann0_mean": 0.00961553728261753,
+      "diff_vs_ann0_std": 0.010251029248185462
+    },
+    {
+      "Architecture": "3 couches (32, 16, 8)",
+      "hidden_layers": "(32, 16, 8)",
+      "Nb paramètres": 1665,
+      "val_loss_mean": 0.08701428138995333,
+      "val_loss_std": 0.014312421056452092,
+      "accuracy_mean": 0.9788235294117648,
+      "f1_mean": 0.9710189452124937,
+      "auc_mean": 0.9942216981132075,
+      "diff_vs_ann0_mean": 0.014197568495897848,
+      "diff_vs_ann0_std": 0.0154626421589679
+    },
+    {
+      "Architecture": "3 couches (64, 32, 16)",
+      "hidden_layers": "(64, 32, 16)",
+      "Nb paramètres": 4609,
+      "val_loss_mean": 0.08257501561098884,
+      "val_loss_std": 0.00908079694179676,
+      "accuracy_mean": 0.9741176470588234,
+      "f1_mean": 0.9645590957165521,
+      "auc_mean": 0.9964622641509434,
+      "diff_vs_ann0_mean": 0.009758302716933365,
+      "diff_vs_ann0_std": 0.009018089553826608
+    }
+  ],
+  "d1_chosen_hidden_layers": [
+    32
+  ],
+  "d2_nonlinearity": {
+    "max_abs_diff_W2W1_equivalence": 1.4210854715202004e-14,
+    "linear_vs_nonlinear": [
+      {
+        "Activation": "Linéaire",
+        "val_loss_mean": 0.07218383188771992,
+        "val_loss_std": 0.0013254071424963396,
+        "accuracy_mean": 0.976470588235294,
+        "f1_mean": 0.967741935483871,
+        "auc_mean": 0.9977594339622641
+      },
+      {
+        "Activation": "ReLU",
+        "val_loss_mean": 0.09102819657576719,
+        "val_loss_std": 0.00910753555711597,
+        "accuracy_mean": 0.9764705882352942,
+        "f1_mean": 0.9676344925419489,
+        "auc_mean": 0.9943396226415094
+      },
+      {
+        "Activation": "Tanh",
+        "val_loss_mean": 0.08378364521338617,
+        "val_loss_std": 0.004833534747158758,
+        "accuracy_mean": 0.9717647058823529,
+        "f1_mean": 0.9609730301427817,
+        "auc_mean": 0.9970518867924527
+      }
+    ]
+  },
+  "d3_xor": {
+    "xor4_linear_acc": 0.25,
+    "xor4_mlp_results": [
+      {
+        "hidden_neurons": 2,
+        "accs_by_seed": [
+          0.5,
+          0.5,
+          0.5,
+          1.0,
+          0.5
+        ],
+        "n_seeds_100pct": 1,
+        "mean_acc": 0.6
+      },
+      {
+        "hidden_neurons": 3,
+        "accs_by_seed": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.5
+        ],
+        "n_seeds_100pct": 4,
+        "mean_acc": 0.9
+      },
+      {
+        "hidden_neurons": 4,
+        "accs_by_seed": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "n_seeds_100pct": 5,
+        "mean_acc": 1.0
+      }
+    ],
+    "xor_noisy200_linear_val_acc": 0.4,
+    "xor_noisy200_mlp4_val_acc": 1.0
+  },
+  "d4_moons": {
+    "moons_val": [
+      {
+        "Modèle": "Linéaire (0 couche)",
+        "val_acc": 0.8555555555555555,
+        "val_f1": 0.8659793814432989,
+        "val_auc": 0.9318518518518519
+      },
+      {
+        "Modèle": "MLP (16, 16) Tanh",
+        "val_acc": 0.9333333333333333,
+        "val_f1": 0.9361702127659575,
+        "val_auc": 0.9881481481481481
+      }
+    ]
+  },
+  "d5_pca": {
+    "pca_explained_variance_ratio": [
+      0.43692469724820254,
+      0.19226383110687362
+    ],
+    "pca_2d_linear_val_acc": 0.9294117647058824,
+    "pca_2d_mlp_val_acc": 0.9529411764705882,
+    "model_30d_val_errors": 1
+  },
+  "d6_init_signal": [
+    {
+      "init_method": "random",
+      "std_a1": 0.03126074556542965,
+      "std_a2": 0.0019837013673918253,
+      "std_a3": 7.321684502209268e-05,
+      "grad_norm_w1": 3.4164665282609574e-05,
+      "grad_norm_w2": 3.6172258598986834e-05,
+      "grad_norm_w3": 3.8771204854497296e-05,
+      "grad_norm_w4": 2.5724649847036273e-05
+    },
+    {
+      "init_method": "xavier",
+      "std_a1": 0.45598483861192407,
+      "std_a2": 0.41764447934282656,
+      "std_a3": 0.31465587308259896,
+      "grad_norm_w1": 0.32165326492174307,
+      "grad_norm_w2": 0.33856130550064706,
+      "grad_norm_w3": 0.2520008049115616,
+      "grad_norm_w4": 0.0991529779634053
+    },
+    {
+      "init_method": "he",
+      "std_a1": 0.8071489797662424,
+      "std_a2": 0.9054316552286213,
+      "std_a3": 0.8354691168324997,
+      "grad_norm_w1": 0.4511139205291147,
+      "grad_norm_w2": 0.6755861552436011,
+      "grad_norm_w3": 0.4880961673190358,
+      "grad_norm_w4": 0.24179932883005115
+    }
+  ]
+}

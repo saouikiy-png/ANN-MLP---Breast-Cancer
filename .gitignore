@@ -1,0 +1,41 @@
+# Environnements et caches
+.venv*/
+venv/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.github/
+
+# Résultats de la version complète
+results_full/
+
+# Livrables, références et défense (pas pour GitHub)
+deliverables/
+references/
+preparation_defense.md
+*.zip
+*.docx
+*.pptx
+
+# Images régénérables (rapport et présentation)
+figures/equations/
+figures/slides/
+
+# Outils de fabrication du rapport, de la présentation et des vérifications
+src/build_report.py
+src/build_pptx.py
+src/build_slide_figures.py
+src/build_defense.py
+src/build_notebook.py
+src/check_pptx_layout.py
+src/verify_report.py
+tests/test_defense_consistency.py
+
+# Éditeur / système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*

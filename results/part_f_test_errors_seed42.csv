@@ -1,0 +1,5 @@
+﻿model,threshold_type,threshold,eval_index,y_true,y_pred,error_type,proba_malin,mean radius,mean texture,mean perimeter,mean area,worst concave points
+ann_1layer,seuil_F2,0.2977,44,0,1,FP,0.3497,11.63,29.29,74.87,415.1,0.0683
+ann_1layer,seuil_F2,0.2977,51,0,1,FP,0.4951,13.38,30.72,86.34,557.2,0.0776
+mlp_32,seuil_F2,0.393,40,1,0,FN,0.1971,15.12,16.68,98.78,716.6,0.1252
+mlp_32,seuil_0.5,0.5,40,1,0,FN,0.1971,15.12,16.68,98.78,716.6,0.1252

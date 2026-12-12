@@ -1,0 +1,50 @@
+{
+  "gradient_check_threshold": 1e-06,
+  "gradient_check_relative_errors": {
+    "tanh": 8.192097691913625e-10,
+    "sigmoid": 7.729229732250859e-09,
+    "elu": 6.103888749026528e-10,
+    "relu": 5.070887663996058e-10,
+    "leaky_relu": 5.374302210903925e-10,
+    "tanh_dropout_0.3": 2.9893469559733643e-10,
+    "tanh_l2_0.05": 9.255087878095159e-10,
+    "tanh_l1_0.05": 8.557459394250165e-10
+  },
+  "sklearn_comparison_val": {
+    "numpy_mlp_val": {
+      "accuracy": 0.9647058823529412,
+      "precision": 1.0,
+      "recall": 0.90625,
+      "specificity": 1.0,
+      "f1": 0.9508196721311475,
+      "error_rate": 0.03529411764705881,
+      "auc": 0.9923349056603774,
+      "average_precision": 0.9890395220588235,
+      "brier_score": 0.034485722064823296,
+      "tp": 29,
+      "tn": 53,
+      "fp": 0,
+      "fn": 3
+    },
+    "sklearn_mlp_val": {
+      "accuracy": 0.9647058823529412,
+      "precision": 1.0,
+      "recall": 0.90625,
+      "specificity": 1.0,
+      "f1": 0.9508196721311475,
+      "error_rate": 0.03529411764705881,
+      "auc": 0.9923349056603774,
+      "average_precision": 0.9893748264451335,
+      "brier_score": 0.03501382850221951,
+      "tp": 29,
+      "tn": 53,
+      "fp": 0,
+      "fn": 3
+    },
+    "notes_differences": [
+      "Initialisation : He normal (NumPy) vs Glorot uniforme (sklearn).",
+      "Régularisation L2 : pénalité absolue 0.5*l2*||W||^2 vs (alpha / N) * 0.5 * ||W||^2 dans sklearn.",
+      "Critère d'arrêt : nombre fixe d'epochs (150) vs tolérance sur perte d'entraînement dans sklearn."
+    ]
+  }
+}

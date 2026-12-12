@@ -1,0 +1,111 @@
+{
+  "version": "1.1",
+  "frozen_before_test_access": true,
+  "primary_model": {
+    "id": "mlp_32",
+    "role": "Modèle principal du devoir",
+    "description": "MLP retenu en D1 (30->32->1, ReLU, init He, Adam lr=0.001, batch_size=32, max 300 epochs, Early Stopping patience=20)",
+    "justification": "Meilleure val_loss moyenne parmi les architectures à couche cachée (0.0741 ± 0.0045, 1025 paramètres). L'ANN à 0 couche est statistiquement équivalent sur validation (Δ=+0.0013±0.0056) et reste évalué comme référence."
+  },
+  "reference_model": {
+    "id": "ann_1layer",
+    "role": "Modèle de référence linéaire (0 couche cachée)",
+    "description": "ANN à une couche de référence (30->1, sigmoïde, GD full-batch, lr=0.5, 300 epochs, init Xavier)"
+  },
+  "models": [
+    {
+      "id": "ann_1layer",
+      "description": "ANN à une couche de référence (30->1, sigmoïde, GD full-batch, lr=0.5, 300 epochs, init Xavier)"
+    },
+    {
+      "id": "mlp_32",
+      "description": "MLP retenu en D1 (30->32->1, ReLU, init He, Adam lr=0.001, batch_size=32, max 300 epochs, Early Stopping patience=20)"
+    }
+  ],
+  "descriptive_appendix_5_activations": {
+    "label": "produit après la sélection, non utilisé pour le choix",
+    "architecture": "30->32->16->1",
+    "init_method": "he",
+    "optimizer": "adam",
+    "lr": 0.001,
+    "batch_size": 32,
+    "epochs": 300,
+    "early_stopping_patience": 20,
+    "activations": [
+      "sigmoid",
+      "tanh",
+      "relu",
+      "leaky_relu",
+      "elu"
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      42,
+      123
+    ],
+    "threshold": 0.5
+  },
+  "immutability_rule": "Aucun modèle, hyperparamètre, seuil ou critère ne sera modifié après la lecture des résultats de test. En cas de crash technique avant l'obtention des résultats, toute correction est documentée dans le rapport.",
+  "file_sha256": {
+    "src/__init__.py": "3929443861b634b975f7be0e5cfc184971ed7dbef28c0b8e96e79276a201cce2",
+    "src/activations.py": "e9fb5e23babc41528e50cf0566d7e63248e9e1723e1c671f545903f485a4010f",
+    "src/ann.py": "a491416f32ad7c925a4f61eb004066a3a03f456d31551e7c819109f19ce6227b",
+    "src/config.py": "860aeb775c005312a41260f33232ffac137ed779bfbcae253bd46792496597d2",
+    "src/data.py": "be3cf1b6dd4d1c2d3e04757f20f62328ca9b21adc08ba2e193bc613d6d6c0f6c",
+    "src/exp_part_a.py": "13a0108ba1a894f73420e4f2080311833604a3803a6dc74ad30c62e2fe755fc3",
+    "src/exp_part_b.py": "a637aef229dbaa248c1fabde4a8016ab55171633d7b4efe5351dad86c66c56f9",
+    "src/exp_part_c.py": "5b75668329270bb2ca04e859269423e85f6e89b454c3853e2ce7f37e4aa828fe",
+    "src/exp_part_d.py": "565919acd2eefb60a1f6b1904413112970cb8dd71d358a5d7bb0227193537ca3",
+    "src/exp_part_e.py": "683c8b67d24e6d85cb8ba49880012428aa2eae13d211bf43ebbb67010b67aa76",
+    "src/exp_part_f.py": "3b8f277205c97b72b718b8aa83691d8761bb59d32e32031d2c2d6b2e65e8b7fe",
+    "src/init.py": "f6022c586926def42e645a49d25e5ee141771229cd8ec8a6e8b101392cc8ecc2",
+    "src/losses.py": "276c2a2a793584066f0b5c82e3aba0b2ead093cff45116a9313a9102bedf9ce7",
+    "src/metrics.py": "f19464b1a90044c952e11981e46a8f15afdcb8c77346c46516c6d238564291b8",
+    "src/mlp.py": "fb1a8662b4985d9420527cd3a4502459c335f5c247f59a9e7d8cf81040cca882",
+    "src/optimizers.py": "7053549dd38dedbc5408e0a17ce7883b7d0de05ccb0580d23a3e9d73cbccd850",
+    "src/part_a_checks.py": "146dec1f69e4c6115f7af383d496e5c46cd01fd79fd50494ebbb214a4df1fc4d",
+    "src/part_d_checks.py": "b2a2b11d6da96c49cb20c9e1a9e6aa31a2e3993ad54f943c1dcf4262c2983d29",
+    "results/split_indices.npz": "25d57b3e4784133e9f7acf329ddf51b7af61891b1fedd2f1b40a729b0ddbe171",
+    "requirements.txt": "7e3b08190e49d9b9b0b9b6c53061dc0243c339e3741e5c0dd195c1b1e5eeea1a"
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    42,
+    123
+  ],
+  "representative_seed_for_plots": 42,
+  "threshold_selection_rule": "Pour chaque modèle et chaque seed, le seuil τ* est choisi sur la VALIDATION en maximisant le F2-score parmi les milieux des probabilités distinctes triées (en cas d'égalité, le plus proche de 0.5). Le seuil 0.5 est également rapporté à titre descriptif.",
+  "test_metrics": [
+    "test_loss_bce",
+    "accuracy",
+    "precision",
+    "recall",
+    "specificity",
+    "f1",
+    "f2",
+    "error_rate",
+    "auc",
+    "average_precision",
+    "brier_score",
+    "tp",
+    "tn",
+    "fp",
+    "fn"
+  ],
+  "test_figures": [
+    "Matrice de confusion (seed=42)",
+    "Courbe ROC + AUC (seed=42)",
+    "Courbe Precision-Recall + AP (seed=42)",
+    "Courbe de calibration + Brier score (seed=42)"
+  ],
+  "bootstrap_plan": {
+    "n_resamples": 2000,
+    "confidence_level": 0.95,
+    "seed": 42,
+    "method": "percentile_bootstrap_on_test_set"
+  }
+}

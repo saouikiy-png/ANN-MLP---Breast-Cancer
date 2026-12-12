@@ -1,0 +1,9 @@
+﻿index_val,y_reel,classe_reelle,proba_malin,classe_predite,erreur_abs,correct
+53,1,Malin,0.0555,0,0.9445,False
+72,1,Malin,0.4053,0,0.5947,False
+0,0,Bénin,0.0005,0,0.0005,True
+1,0,Bénin,0.0071,0,0.0071,True
+2,1,Malin,0.8615,1,0.1385,True
+3,1,Malin,0.9995,1,0.0005,True
+4,0,Bénin,0.0014,0,0.0014,True
+5,0,Bénin,0.0022,0,0.0022,True

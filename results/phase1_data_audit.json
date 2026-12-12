@@ -1,0 +1,65 @@
+{
+  "metadata": {
+    "nom": "Breast Cancer Wisconsin (Diagnostic)",
+    "source": "UCI Machine Learning Repository / scikit-learn (load_breast_cancer)",
+    "url_uci": "https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic",
+    "doi": "10.24432/C5DW2B",
+    "auteurs": "Dr. William H. Wolberg, W. Nick Street, Olvi L. Mangasarian (University of Wisconsin, 1995)",
+    "date_consultation": "2026-12-11",
+    "licence": "CC BY 4.0 (UCI) / BSD-3-Clause (distribution scikit-learn)",
+    "problematique": "Classification binaire supervisée visant à prédire si une masse mammaire est maligne (y=1) ou bénigne (y=0) à partir de 30 descripteurs morphologiques de noyaux cellulaires.",
+    "pertinence_ann_mlp": "Les 30 variables sont numériques continues, présentent des échelles hétérogènes, une forte colinéarité (rayon/périmètre/aire) et des frontières potentiellement non linéaires, ce qui en fait un cas adapté pour comparer un ANN linéaire (1 couche) et un MLP non linéaire."
+  },
+  "audit": {
+    "n_observations": 569,
+    "n_features": 30,
+    "n_missing": 0,
+    "n_duplicates": 0,
+    "total_iqr_outlier_cells_train": 442,
+    "top_outlier_features_train": {
+      "area error": 46,
+      "perimeter error": 29,
+      "radius error": 27,
+      "compactness error": 25,
+      "fractal dimension error": 21
+    },
+    "splits": {
+      "global": {
+        "n_total": 569,
+        "n_malin": 212,
+        "n_benin": 357,
+        "prop_malin": 0.3726,
+        "prop_benin": 0.6274
+      },
+      "train": {
+        "n_total": 398,
+        "n_malin": 148,
+        "n_benin": 250,
+        "prop_malin": 0.3719,
+        "prop_benin": 0.6281
+      },
+      "val": {
+        "n_total": 85,
+        "n_malin": 32,
+        "n_benin": 53,
+        "prop_malin": 0.3765,
+        "prop_benin": 0.6235
+      },
+      "test": {
+        "n_total": 86,
+        "n_malin": 32,
+        "n_benin": 54,
+        "prop_malin": 0.3721,
+        "prop_benin": 0.6279
+      }
+    },
+    "standardization_check": {
+      "train_max_abs_mean": 4.971177015538923e-15,
+      "train_max_std_err": 9.992007221626409e-16,
+      "val_max_abs_mean": 0.19364029444751252,
+      "val_max_std_err": 0.4190868233314564,
+      "test_max_abs_mean": 0.37322739793245063,
+      "test_max_std_err": 0.369045640098971
+    }
+  }
+}

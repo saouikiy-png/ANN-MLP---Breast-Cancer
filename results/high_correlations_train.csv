@@ -1,0 +1,16 @@
+﻿feature_1,feature_2,abs_corr
+mean perimeter,mean radius,0.9977
+worst perimeter,worst radius,0.9934
+mean area,mean radius,0.9881
+mean area,mean perimeter,0.9869
+worst area,worst radius,0.9855
+worst area,worst perimeter,0.9778
+perimeter error,radius error,0.9757
+worst radius,mean perimeter,0.969
+worst radius,mean radius,0.9686
+worst perimeter,mean perimeter,0.9685
+worst perimeter,mean radius,0.9622
+worst radius,mean area,0.9603
+worst area,mean area,0.9559
+area error,radius error,0.9554
+worst perimeter,mean area,0.954

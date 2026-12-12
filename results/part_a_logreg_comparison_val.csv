@@ -1,0 +1,4 @@
+﻿Modèle,Optimiseur,val_loss,Accuracy,Precision,Recall,F1,AUC
+ANN 1 couche NumPy (seed=42),"GD full-batch (lr=0.5, 300 ep.)",0.072246,0.9765,1.0,0.9375,0.9677,0.9965
+"sklearn LogisticRegression (C=1.0, L2)",L-BFGS (quasi-Newton),0.084758,0.9647,1.0,0.9062,0.9508,0.9965
+"sklearn LogisticRegression (C=1e6, quasi sans L2)",L-BFGS (quasi-Newton),1.344674,0.9529,1.0,0.875,0.9333,0.9667

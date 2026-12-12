@@ -1,0 +1,43 @@
+{
+  "xor4_linear_acc": 0.25,
+  "xor4_mlp_results": [
+    {
+      "hidden_neurons": 2,
+      "accs_by_seed": [
+        0.5,
+        0.5,
+        0.5,
+        1.0,
+        0.5
+      ],
+      "n_seeds_100pct": 1,
+      "mean_acc": 0.6
+    },
+    {
+      "hidden_neurons": 3,
+      "accs_by_seed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "n_seeds_100pct": 4,
+      "mean_acc": 0.9
+    },
+    {
+      "hidden_neurons": 4,
+      "accs_by_seed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_seeds_100pct": 5,
+      "mean_acc": 1.0
+    }
+  ],
+  "xor_noisy200_linear_val_acc": 0.4,
+  "xor_noisy200_mlp4_val_acc": 1.0
+}

@@ -1,0 +1,16 @@
+{
+  "init_W_l2_diff_seed0_vs_seed42": 1.6058858260034017,
+  "minibatch_bs32_lr05_final_train_loss": 0.03426291958079762,
+  "minibatch_bs32_lr05_final_val_loss": 0.21221361894553517,
+  "minibatch_bs32_lr05_min_val_loss": 0.06680803612040262,
+  "logreg_C1e6_max_iter10000_n_iter": 33,
+  "logreg_C1e6_warnings": [],
+  "logreg_C1e6_val_loss": 1.3446742575605062,
+  "logreg_C1e6_val_acc": 0.9529411764705882,
+  "l2_equiv_value": 0.002512562814070352,
+  "ann_l2_equiv_val_loss": 0.0784747026136256,
+  "ann_l2_equiv_val_acc": 0.9647058823529412,
+  "logreg_C1_val_loss": 0.08475815914697445,
+  "logreg_C1_val_acc": 0.9647058823529412,
+  "max_abs_weight_diff_ann_l2_vs_logreg_C1": 0.2010094495714858
+}

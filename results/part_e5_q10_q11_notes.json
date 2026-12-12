@@ -1,0 +1,4 @@
+{
+  "question_10_regimes": "Underfitting : train_loss et val_loss restent élevées (>20% au-dessus du meilleur modèle) et continuent de décroître en fin de budget. Bon ajustement : val_loss proche de son minimum, écart train-val faible et métriques de validation stables. Overfitting : train_loss descend vers 0 tandis que val_loss remonte nettement (>1,25x son minimum) après un minimum précoce.",
+  "question_11_metrics": "Dans un contexte médical (dépistage du cancer du sein), le Recall sur la classe maligne (sensibilité) est prioritaire car un faux négatif retarde la prise en charge. L'Accuracy seule est insuffisante : avec 62,7 % de cas bénins, un classifieur trivial obtiendrait 62,7 % d'accuracy avec 0 % de Recall ; de plus, à seuil fixe 0,5, l'accuracy peut masquer une perte de calibration."
+}
